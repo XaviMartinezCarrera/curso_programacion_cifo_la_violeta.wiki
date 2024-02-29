@@ -42,3 +42,4 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 # Mindset
 
 * Planificación semanal en libreta dividiendo las tareas en días y franjas horarias.
+* Actualización constante de las tareas en base a prioridades.
