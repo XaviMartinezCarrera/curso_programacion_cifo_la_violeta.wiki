@@ -39,11 +39,6 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 ![React Web](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/98c21e11-b658-4ed4-92a1-d66026f1fc4e)
 
-
-
-
-
-
-
+# Mindset
 
 * Planificación semanal en libreta dividiendo las tareas en días y franjas horarias.
