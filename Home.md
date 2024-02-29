@@ -41,7 +41,7 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 # GIT y GITHUB
 
-* Se han practicado los comandos de Git: status, init, add, commit, push y clone.
+* Se han practicado los comandos de Git: status, init, add, commit, push, log y clone.
 * Poner pantallazo de los repositorios y commits.
 
 # Mindset
