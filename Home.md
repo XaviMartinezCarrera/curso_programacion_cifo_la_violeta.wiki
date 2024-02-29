@@ -33,7 +33,9 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 ![certificate-java-programming-i](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/3cd1bca4-fa48-4788-b03d-733c8142e879)
 
-* React Web Describing the UI & Adding Interactivity:
+# React Web
+
+* Describing the UI & Adding Interactivity.
 
 ![React Web](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/98c21e11-b658-4ed4-92a1-d66026f1fc4e)
 
