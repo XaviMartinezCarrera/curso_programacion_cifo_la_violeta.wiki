@@ -27,9 +27,20 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 # MOOC JAVA
 
-* Acabado el Java Programming 1:
+* Java Programming 1 terminado:
 
 ![MOOC](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/350db213-8227-49ae-b15d-62cda37d5a21)
+
+![certificate-java-programming-i](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/3cd1bca4-fa48-4788-b03d-733c8142e879)
+
+* React Web Describing the UI & Adding Interactivity:
+
+![React Web](https://github.com/XaviMartinezCarrera/Curso-Programacion-CIFO-La-Violeta/assets/157368906/98c21e11-b658-4ed4-92a1-d66026f1fc4e)
+
+
+
+
+
 
 
 
