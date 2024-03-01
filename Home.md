@@ -45,7 +45,8 @@ Cursos realizados por mi cuenta durante este tiempo:
 # GIT y GITHUB
 
 * Se han practicado los comandos de Git: status, init, add, commit, push, log, clone, remote -v, remote rm y remote add.
-* Poner pantallazo de los repositorios y commits.
+
+![Git](https://github.com/XaviMartinezCarrera/curso_programacion_cifo_la_violeta/assets/157368906/81ba3aae-cec8-4808-b2ba-fda4a0517b0c)
 
 # Mindset
 
