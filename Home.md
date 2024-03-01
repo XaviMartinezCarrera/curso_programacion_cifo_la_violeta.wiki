@@ -49,3 +49,8 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 * Planificación semanal en libreta dividiendo las tareas en días y franjas horarias.
 * Actualización constante de las tareas en base a prioridades.
+
+# Path
+
+* Enviado por mail.
+* También está en el apartado Mindset del Proyecto Quarto.
