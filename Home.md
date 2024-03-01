@@ -19,7 +19,7 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 
 # Cursos
 
-* Cursos realizados por mi cuenta durante este tiempo:
+Cursos realizados por mi cuenta durante este tiempo:
 
 * Curso HTML, CSS y JavaScript: https://www.youtube.com/watch?v=QwMlgfMK6fQ&list=PLJubkp8BnTJtjPikTnv8JoYWKFjUu7bRH
 * Curso POO: https://www.youtube.com/watch?v=tcza2FEz4u4&list=PLQxX2eiEaqbwNP20GMMCjRslRq2lOLWlg
