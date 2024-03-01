@@ -14,6 +14,7 @@ Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
 # Quarto
 
 * Documentación del resumen de los apuntes de clase, recogidos diariamente en libreta.
+* También se documenta el Proyecto Personal.
 * Se han trabajado funciones básicas de Quarto.
 
 # Cursos
