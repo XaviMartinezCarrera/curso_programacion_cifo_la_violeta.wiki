@@ -1,5 +1,3 @@
-Welcome to the Curso-Programacion-CIFO-La-Violeta wiki!
-
 # Proyecto React
 
 * AppMusic (nombre provisional).
